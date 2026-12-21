@@ -15,6 +15,7 @@ A tiny hand-reviewed directory of good tools. Makers add themselves with a pull 
 | Tool | What it does |
 |------|--------------|
 | <img src="https://warmup.rocks/favicon.ico" width="16" height="16"> [**Warmup Rocks**](https://warmup.rocks/) | Your cache is cold. Your visitors pay for it. |
+| [**Small Biz Pricing Tools**](https://dotorymook-studio.github.io/small-biz-pricing-tools/) | 38 free pricing, profit and tax calculators for small service businesses. |
 
 ---
 
